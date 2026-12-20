@@ -1,0 +1,6 @@
+bin/cluster-fmt
+bin/cluster-fmt-clil
+bin/cluster-fmt.exe
+tests/out/
+*.o
+*.tmp

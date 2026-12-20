@@ -1,0 +1,9 @@
+{
+  // Lenient JSON with comments and trailing commas
+  "project": "cluster-fmt",
+  "features": [
+    "json",
+    "csv",
+    "cld",
+  ],
+}

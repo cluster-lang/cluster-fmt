@@ -1,0 +1,9 @@
+# Cluster Document (.cld) example
+name: cluster-fmt
+version: 1
+stable: true
+targets: [linux, windows, macos]
+author {
+  handle: zk-mohammad
+  email: "zk-mohammad@proton.me"
+}

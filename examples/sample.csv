@@ -1,0 +1,4 @@
+id,name,role,active,score
+1,Ayesha,admin,true,98.5
+2,"Khan, Zaid",maintainer,true,99.0
+3,Omar,viewer,false,87.25

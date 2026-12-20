@@ -1,0 +1,1 @@
+{"service":"cluster-api","version":2,"enabled":true,"tags":["fast","zero-deps","native"],"users":[{"id":1,"name":"Ayesha","role":"admin","score":98.5},{"id":2,"name":"Zaid","role":"maintainer","score":99.0},{"id":3,"name":"Omar","role":"viewer","score":87.25}],"meta":{"region":"ap-south-1","tls":true,"note":null}}
