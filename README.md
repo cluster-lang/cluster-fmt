@@ -1,5 +1,7 @@
 # `cluster-fmt`
 
+> **Status:** This project is under active development — new features will be continuously added over time, and it is **ready for testing and real-world use**.
+
 A fast, zero-dependency, pure-Cluster CLI for validating, formatting, querying, diffing, inspecting, and converting **JSON**, **JSON5 (`--lenient`)**, **NDJSON**, **CSV/TSV**, and **`.cld` (Cluster Document)** files in a single **119 KB** native binary.
 
 ---
